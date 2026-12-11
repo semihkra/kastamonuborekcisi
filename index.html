@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -35,7 +36,7 @@
             max-width: 400px;
             max-height: 400px;
             /* Buraya logonuzun resim linkini koyabilirsiniz */
-            background-image: url('logo.png'); 
+            background-image: url('logo.png');
             background-size: contain;
             background-repeat: no-repeat;
             background-position: center;
@@ -48,7 +49,7 @@
             background-color: #ffffff;
             text-align: center;
             padding: 20px 15px 15px 15px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -64,11 +65,13 @@
         .meshur-tag {
             font-family: 'Caveat', cursive;
             font-size: 26px;
-            color: #d97706; /* Şık ve canlı sıcak turuncu/altın tonu */
+            color: #d97706;
+            /* Şık ve canlı sıcak turuncu/altın tonu */
             position: absolute;
             top: -16px;
             left: -8px;
-            transform: rotate(-10deg); /* Doğal el yazısı efekti için hafif eğim */
+            transform: rotate(-10deg);
+            /* Doğal el yazısı efekti için hafif eğim */
             white-space: nowrap;
         }
 
@@ -127,14 +130,14 @@
             font-weight: 700;
             font-size: 16px;
             color: #1a1a1a;
-            text-shadow: 0 1px 3px rgba(255,255,255,0.8);
+            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.8);
         }
 
         .item-desc {
             font-size: 13px;
             color: #555;
             margin-top: 4px;
-            text-shadow: 0 1px 2px rgba(255,255,255,0.7);
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7);
         }
 
         .item-price {
@@ -142,7 +145,7 @@
             font-size: 16px;
             color: #8a5c00;
             white-space: nowrap;
-            text-shadow: 0 1px 3px rgba(255,255,255,0.8);
+            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.8);
         }
 
         /* Sabit WhatsApp Butonu */
@@ -159,7 +162,7 @@
             justify-content: center;
             align-items: center;
             font-size: 30px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
             z-index: 1000;
             text-decoration: none;
             transition: transform 0.3s;
@@ -195,25 +198,96 @@
             color: #b57c1e;
             margin-bottom: 2px;
         }
+
+        /* Logo + Başlık Satırı */
+        .brand-row {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .brand-logo {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: contain;
+            background: #fff;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 420px) {
+            header h1 {
+                font-size: 19px;
+            }
+
+            .brand-logo {
+                width: 44px;
+                height: 44px;
+            }
+
+            .brand-row {
+                gap: 8px;
+            }
+        }
+
+        /* Alt Bilgi (Footer) */
+        .site-footer {
+            max-width: 600px;
+            margin: 40px auto 0 auto;
+            padding: 20px 15px 10px 15px;
+            text-align: center;
+            border-top: 1px solid rgba(181, 124, 30, 0.25);
+            font-size: 13px;
+            color: #777;
+            line-height: 1.7;
+        }
+
+        .site-footer .copyright {
+            color: #8a5c00;
+            font-weight: 600;
+        }
+
+        .site-footer .credit a,
+        .site-footer .credit .dev-name {
+            color: #b57c1e;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .site-footer .credit a:hover {
+            text-decoration: underline;
+        }
+
+        .site-footer .credit i {
+            color: inherit;
+            margin-right: 2px;
+        }
     </style>
 </head>
+
 <body>
 
     <header>
-        <div class="brand-container">
-            <span class="meshur-tag">meşhur</span>
-            <h1>Kastamonu Börekçisi</h1>
+        <div class="brand-row">
+            <img src="logo-ikon.png" alt="Kastamonu Börekçisi logosu" class="brand-logo">
+            <div class="brand-container">
+                <span class="meshur-tag">meşhur</span>
+                <h1>Kastamonu Börekçisi</h1>
+            </div>
         </div>
         <div class="social-buttons">
             <a href="https://instagram.com/kstmnbrkcsi" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.google.com/maps/place/Kastamonu+B%C3%B6rek%C3%A7isi/@40.024193,26.017587,6z/data=!4m10!1m2!2m1!1zS2FzdGFtb251IELDtnJla8OnaXNp!3m6!1s0x14ce43c9aaa7cff9:0x1ccb0601a61fdea3!8m2!3d39.020382!4d31.1509924!15sChVLYXN0YW1vbnUgQsO2cmVrw6dpc2laFyIVa2FzdGFtb251IGLDtnJla8OnaXNpkgEIcGllX3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnN4VkZVelpESmtNbU13VFd4V2JsVkhiM2hsUkd4aFlUQndNbVZIWXhBQuABAPoBBAgAEDY!16s%2Fg%2F113hsz06t?entry=ttu&g_ep=EgoyMDI2MDgwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" title="Google Haritalar'da Bul" style="color:#EA4335;"><i class="fas fa-map-marker-alt"></i></a>
+            <a href="https://www.google.com/maps/place/Kastamonu+B%C3%B6rek%C3%A7isi/@40.024193,26.017587,6z/data=!4m10!1m2!2m1!1zS2FzdGFtb251IELDtnJla8OnaXNp!3m6!1s0x14ce43c9aaa7cff9:0x1ccb0601a61fdea3!8m2!3d39.020382!4d31.1509924!15sChVLYXN0YW1vbnUgQsO2cmVrw6dpc2laFyIVa2FzdGFtb251IGLDtnJla8OnaXNpkgEIcGllX3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnN4VkZVelpESmtNbU13VFd4V2JsVkhiM2hsUkd4aFlUQndNbVZIWXhBQuABAPoBBAgAEDY!16s%2Fg%2F113hsz06t?entry=ttu&g_ep=EgoyMDI2MDgwNC4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank" title="Google Haritalar'da Bul" style="color:#EA4335;"><i
+                    class="fas fa-map-marker-alt"></i></a>
         </div>
     </header>
 
     <div class="menu-container">
-        
+
         <div class="category-title">Börek Çeşitleri</div>
-        
+
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Kıymalı Kol Böreği</div>
@@ -232,25 +306,25 @@
             <div class="item-info">
                 <div class="item-name">Patatesli Kol Böreği</div>
             </div>
-            <div class="item-price">120TL</div>
+            <div class="item-price">120 TL</div>
         </div>
         <div class="menu-item">
             <div class="item-info">
-                <div class="item-name"> Ispanaklı Kol Böreği</div>
+                <div class="item-name">Ispanaklı Kol Böreği</div>
             </div>
-            <div class="item-price">120TL</div>
+            <div class="item-price">120 TL</div>
         </div>
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Su Böreği</div>
             </div>
-            <div class="item-price">120TL</div>
+            <div class="item-price">120 TL</div>
         </div>
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Küt Böreği</div>
             </div>
-            <div class="item-price">120TL</div>
+            <div class="item-price">120 TL</div>
         </div>
 
         <div class="kg-price-note">
@@ -261,7 +335,7 @@
             </div>
         </div>
         <div class="category-title">Bükme Çeşitleri</div>
-        
+
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Mercimekli Bükme</div>
@@ -283,7 +357,7 @@
             <div class="item-price">25 TL</div>
         </div>
         <div class="category-title">Simit Çeşitleri</div>
-        
+
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Simit</div>
@@ -298,7 +372,7 @@
             <div class="item-price">25 TL</div>
         </div>
         <div class="category-title">Poğaça Çeşitleri</div>
-        
+
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Kaşarlı Poğaça</div>
@@ -401,22 +475,22 @@
             <div class="item-price">50 TL</div>
         </div>
 
-        
-         <div class="category-title">Pide Çeşitleri</div>
-        
+
+        <div class="category-title">Pide Çeşitleri</div>
+
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Kıymalı Kır Pidesi</div>
             </div>
             <div class="item-price">60 TL</div>
         </div>
-         <div class="menu-item">
+        <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Peynirli Kır Pidesi</div>
             </div>
             <div class="item-price">60 TL</div>
         </div>
-         <div class="menu-item">
+        <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Patatesli Kır Pidesi</div>
             </div>
@@ -424,7 +498,7 @@
         </div>
 
         <div class="category-title">İçecekler</div>
-        
+
         <div class="menu-item">
             <div class="item-info">
                 <div class="item-name">Küçük Çay</div>
@@ -446,7 +520,7 @@
         </div>
         <div class="menu-item">
             <div class="item-info">
-                <div class="item-name">Meyve Suyu Çeşitleri(200ml)</div>
+                <div class="item-name">Meyve Suyu Çeşitleri (200 ml)</div>
             </div>
             <div class="item-price">25 TL</div>
         </div>
@@ -471,9 +545,18 @@
 
     </div>
 
+    <footer class="site-footer">
+        <div class="copyright">&copy; <span id="yil">2026</span> Kastamonu Börekçisi &middot; Tüm hakları saklıdır.</div>
+        <div class="credit">
+            Tasarım &amp; Geliştirme: <a href="mailto:skara9215@gmail.com" title="E-posta gönder"><i class="fas fa-envelope"></i> Semih KARA</a>
+        </div>
+    </footer>
+    <script>document.getElementById('yil').textContent = new Date().getFullYear();</script>
+
     <a href="https://wa.me/905388703373" class="whatsapp-btn" target="_blank">
         <i class="fab fa-whatsapp"></i>
     </a>
 
 </body>
+
 </html>
